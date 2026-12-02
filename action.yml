@@ -1,0 +1,14 @@
+name: 'Stripe Smart Decline Window & PIX Fallback'
+description: 'Analyzes Stripe card decline codes in real time, schedules optimal payday retry windows, and generates instant PIX/ACH f'
+author: 'Ricardo-BR-IT'
+branding:
+  icon: 'zap'
+  color: 'purple'
+inputs:
+  target_payload:
+    description: 'JSON or URL payload to process'
+    required: false
+    default: '{}'
+runs:
+  using: 'node20'
+  main: 'index.js'

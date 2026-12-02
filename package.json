@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/stripe-smart-decline-window-pix-fallback",
+  "version": "1.0.0",
+  "description": "Analyzes Stripe card decline codes in real time, schedules optimal payday retry windows, and generates instant PIX/ACH fallback links inside Stripe Dashboard.",
+  "main": "index.js",
+  "bin": {
+    "stripe-smart-decline-window-pix-fallback": "./index.js"
+  },
+  "license": "MIT"
+}
